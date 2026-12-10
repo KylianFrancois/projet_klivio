@@ -1,0 +1,882 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --navy: #152237;
+    --green: #44DD8A;
+    --blue: #15B7E2;
+    --gradient: linear-gradient(135deg, var(--green), var(--blue));
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    overflow-x: clip;
+}
+
+/* ----------------HEADER --------------- */
+
+#containerHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 0 86px;
+    background-color: var(--navy);
+    min-height: 80px;
+}
+
+#containerHeaderStart{
+    display: flex;
+    align-items: center;
+}
+
+#containerHeaderButtons{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 32px;
+    height: 100%;
+}
+
+#containerHeaderButtons a {
+    text-decoration: none;
+}
+
+#containerHeaderStart img{
+    height: 31px;
+    margin-right: 75px;
+}
+
+#containerHeaderStart p{
+    color: white;
+    font-size: 15px;
+    margin: 0;
+}
+
+#containerHeaderInput{
+    width: 30%;
+    border: 2px solid white;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 200px;
+    max-width: 400px;
+}
+
+#containerHeaderInput form {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    padding-right: 12px;
+}
+
+#containerHeaderInput button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+#containerHeaderInput input {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    color: white;
+    padding: 10px;
+}
+
+#containerHeaderInput input::placeholder{
+    color: white;
+}
+
+.fa-magnifying-glass{
+    color: white;
+}
+
+#headerNav a{
+    text-decoration: none;
+    color: white;
+}
+
+#containerHeaderButtonConnexion{
+    background-color: white;
+    color: black;
+    padding: 12px 32px;
+    border-radius: 12px;
+    border: none;
+}
+
+#containerHeaderButtonInscription{
+    background-image: linear-gradient(135deg, #44DD8A, #15B7E2);
+    color: black;
+    padding: 12px 32px;
+    border-radius: 12px;
+    border: none;
+}
+
+#burger {
+    background-color: transparent;
+    border: none;
+    display: none;
+}
+
+
+/* ----------- HEADER ----------------- */
+
+/* ----------- HEROES SECTION ----------------- */
+
+#section-heroes {
+    background-image:
+        linear-gradient(135deg, #44DD8AB3, #15B7E2B3),
+        url("./assets/bg-header.png");
+    background-size: 100% 100%, cover;   /* dégradé plein, image entière */
+    background-position: center, center;
+    background-repeat: no-repeat, no-repeat;
+
+    height: 451px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#section-heroes h1{
+    font-weight: 800;
+    font-size: 48px;
+}
+
+#section-heroes h2{
+    font-weight: 500;
+    font-size: 20px;
+}
+
+#section-heroes button{
+    margin-top: 15px;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 12px;
+    background-color: white;
+    color: black;
+    font-size: 15px;
+}
+
+/* ----------- HEROES SECTION ----------------- */
+
+/* ----------- SECTION FORMATION CARD ----------------- */
+
+#section-formationsCards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    background-color: white;
+    padding: 100px;
+}
+
+#section-formationsCards button{
+    margin: 0 auto;
+    width: 20%;
+    padding: 18px;
+    border-radius: 12px;
+    background-color: #152237;
+    color: white;
+    border: none;
+    margin-top: 50px;
+}
+
+#section-formationsCards h2{
+    font-weight: 800;
+    font-size: 36px;
+    margin-bottom: 34px;
+}
+
+#containerFormationCards{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.formationCardImg{
+    position: relative;
+}
+
+.formationCardImg img {
+    width: 100%;
+    height: 100%;
+}
+
+.stars {
+    color: #FFC700;
+}
+
+.starOpa{
+    opacity: 0.3;
+}
+
+.formationCardPriceOutline{
+    color: gray;
+    font-size: 10px;
+    text-decoration: line-through;
+}
+
+.formationCardPrice{
+    background-color: #152237;
+    color: white;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 5px 10px;
+    position: absolute;
+    bottom: -15px;
+    right: 15px;
+}
+
+.formationCard h3{
+    margin-top: 30px;
+}
+
+.formationCard {
+    width: 100%;
+    padding: 20px;
+    line-height: 30px;
+}
+
+/* ----------- SECTION FORMATION RECENTCARD ----------------- */
+
+#section-formationsRecentCards{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: #152237;
+    padding: 100px;
+}
+
+#section-formationsRecentCards button{
+    margin: 0 auto;
+    width: 20%;
+    padding: 18px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    border: none;
+    margin-top: 50px;
+}
+
+#section-formationsRecentCards h2{
+    font-weight: 800;
+    font-size: 36px;
+    margin-bottom: 34px;
+    color: white;
+}
+
+#containerFormationRecentCards{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.formationRecentCardImg{
+    position: relative;
+}
+
+.formationRecentCardImg img {
+    width: 100%;
+    height: 100%;
+}
+
+.stars {
+    color: #FFC700;
+}
+
+.starOpa{
+    opacity: 0.3;
+}
+
+.formationRecentCardPriceOutline{
+    color: gray;
+    font-size: 10px;
+    text-decoration: line-through;
+}
+
+.formationRecentCardPrice{
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 5px 10px;
+    position: absolute;
+    bottom: -15px;
+    right: 15px;
+}
+
+.formationRecentCard h3{
+    margin-top: 30px;
+}
+
+.formationRecentCard {
+    width: 100%;
+    padding: 20px;
+    line-height: 30px;
+    color: white;
+}
+
+/* -------------------------------------------------- */
+
+/* ----------- SECTION AVIS CLIENTS ----------------- */
+
+#section-avisClients{
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+}
+
+#section-avisClients h2{
+    text-align: center;
+    font-size: 40px;
+    font-weight: 900;
+}
+
+#containerAvisClients{
+    display: flex;
+    padding-top: 64px;
+}
+
+#containerAvisClients h3{
+    font-size: 24px;
+}
+
+#containerAvisClients p{
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.avisClient{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    gap: 14px;
+}
+
+.avisClientImg{
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* ---------------------------------------------- */
+
+/* ------------------- AVIS CLIENTS --------------------------- */
+
+#section-avantages{
+    display: flex;
+    flex-direction: row;
+    padding: 100px;
+    width: 100%;
+    background-color: #F5F5F5;
+}
+
+#section-avantages-blocOne h2{
+    font-size: 40px;
+    font-weight: 900;
+}
+
+#section-avantages-blocOne div{
+    display: flex;
+    margin-top: 25px;
+    gap: 30px;
+}
+
+#section-avantages-blocOne div svg{
+    width: 30px;
+}
+
+#section-avantages-blocImg{
+    padding-left: 30px;
+    width: 100%;
+    height: 100%;
+}
+
+/* ---------------------------------------------- */
+
+/* ------------------- SECTION CREER VOS FORMATIONS --------------------------- */
+
+#section-creerVosFormations{
+    display: flex;
+    flex-direction: row;
+    padding: 100px;
+    background-color: #44DD8A;
+    width: 100%;
+}
+
+#section-creerVosFormationsBlocOne{
+    width: 50%;
+}
+
+#section-creerVosFormationsBlocOne h2 {
+    font-size: 40px;
+    font-weight: 900;
+}
+
+#section-creerVosFormationsBlocOne div{
+    display: flex;
+    margin-top: 25px;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+#section-creerVosFormationsBlocOne div svg {
+    width: 30px;
+    flex-shrink: 0;
+}
+
+#section-creerVosFormationsBlocImg img{
+    width: 100%;
+    height: 100%;
+    padding-right: 30px;
+}
+
+/* ---------------------------------------------- */
+/* ------------------- SECTION A PROPOS --------------------------- */
+
+#section-aPropos{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+#section-aPropos div{
+    width: 100%;
+    min-height: 400px;   /* au lieu de height */
+}
+
+#section-aProposImg {
+    display: flex;
+    justify-content: center; /* Centre horizontalement */
+    align-items: center;     /* Centre verticalement */
+    height: 100%;            /* S'assure que la div prend toute la hauteur */
+    width: 100%;
+    background-color: #152237;
+}
+
+#section-aProposImg img {
+    max-height: 100%;        /* Empêche l'image de dépasser la hauteur du conteneur */
+    max-width: 100%;         /* Empêche l'image de dépasser en largeur */
+    object-fit: contain;     /* Garde les proportions de l'image */
+}
+
+#section-aProposBlocOne{
+    background-color: #F5F5F5;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 24px;
+    width: 50%;
+}
+
+#section-aProposBlocOne p{
+    font-size: 18px;
+    line-height: 34px;
+}
+
+#section-aProposBlocOne h2{
+    font-size: 32px;
+    font-weight: 900;
+}
+
+#section-aProposImg{
+    height: 100%;
+    width: 100%;
+}
+
+/* ------------------------------------------- */
+/* ----------------------- SECTION CONTACT --------------------- */
+
+#section-contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px;
+    gap: 32px;
+}
+
+#section-contact form {
+    width: 100%;
+}
+
+#section-contactContainer{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 32px;
+}
+
+#section-contactInputs{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+#section-contactLine{
+  border: none;
+  border-top: 2px solid #44DD8A;
+  width: 40%;
+}
+
+#section-contactInputs input{
+    width: 40%;
+    padding: 12px;
+    background-color: #152237;
+    outline: none;
+    color: white;
+}
+
+#section-contactInputs input::placeholder{
+    color: white;
+}
+
+#section-contactTextArea{
+    width: 100%;
+}
+
+#section-contactTextArea textarea{
+    width: 100%;
+    min-height: 200px;
+    padding: 20px;
+    background-color: #152237;
+    outline: none;
+    color: white;
+}
+
+#section-contactTextArea textarea::placeholder{
+    color: white;
+}
+
+
+#section-contact h2{
+    font-size: 36px;
+    font-weight: 900;
+}
+
+#section-contact button{
+    background-color: #44DD8A;
+    width: 25%;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 24px;
+}
+
+/* ------------------------------------------- */
+/* ----------------------- SECTION FOOTER --------------------- */
+
+#footer{
+    border-top: 10px solid;
+    border-image: linear-gradient(to right, #44DD8A, #18A0FB) 1;
+    width: 100%;
+    background-color: #152237;
+    padding: 50px;
+}
+
+#containerFooter{
+    display: flex;
+    justify-content: space-between;
+}
+
+#containerFooter img{
+    width: 250px;
+    height: 87px;
+}
+
+#containerFooterCoords div{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+#containerFooterMentionCoords{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    gap: 32px;
+}
+
+#containerFooterMentionCoords h3{
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#containerFooterMentionCoords p{
+    line-height: 30px;
+}
+
+#footerButtons{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+#footerButtons button{
+    width: 150px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+    border-radius: 8px;
+}
+
+#footerButtonInscrip{
+    background: linear-gradient(135deg, #44DD8A, #15B7E2);
+}
+
+#footerLine{
+    border: none;
+    border-top: 2px solid #44DD8A;
+    width: 100%;
+    margin: 30px auto;
+}
+
+#footerMedias{
+    display: flex;
+    color: white;
+    width: 100%;
+}
+
+#copyRight{
+    width: 50%;
+    font-size: 15px;
+}
+
+#contact {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 32px;
+    width: 50%;
+}
+
+/* ------------------------------------------- */ 
+
+@media screen and (max-width: 1023px) {
+
+    #headerNav{
+        display: none;
+    }
+
+    #containerHeaderInput{
+        display: none;
+    }
+    
+    #containerHeaderButtons{
+        display: none;
+    }
+    
+    #containerHeader {
+        display: flex;
+        justify-content: space-around;
+        padding: 0;
+    }
+
+    #burger{
+        display: block;
+    }
+    
+    #section-heroes {
+        gap: 22px;
+    }
+
+    #section-heroes h1{
+        font-size: 32px;
+    }
+
+    #section-heroes h2{
+        font-size: 20px;
+    }
+
+    #section-formationsRecentCards,
+    #section-formationsCards {
+        padding: 50px;
+    }
+
+    #section-formationsCards h2{
+        text-align: center;
+        font-size: 30px;
+    }
+
+    #containerFormationCards{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 52px;
+    }
+
+    #section-formationsCards button{
+        width: 100%;
+        padding: 12px 50px;
+    }
+
+    #section-formationsRecentCards h2{
+        text-align: center;
+        font-size: 30px;
+    }
+
+    #section-formationsRecentCards button{
+        width: 100%;
+        padding: 12px 50px;
+    }
+
+    #containerFormationRecentCards{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 52px;
+    }
+
+    #containerAvisClients{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #section-avisClients{
+        padding: 100px 0;
+    }
+
+    .avisClient{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 80%;
+    }
+
+    #section-avantages{
+        display: flex;
+        flex-direction: column;
+        justify-items: center;
+        align-items: center;
+        gap: 32px;
+        padding: 100px 50px;
+    }
+
+    #section-avantages-blocOne h2{
+        text-align: center;
+    }
+    
+    #section-avantages-blocOne div{
+        display: flex;
+        margin-top: 25px;
+        align-items: center;
+        gap: 30px;
+    }
+
+    #section-avantages-blocImg{
+        width: 100%;
+        height: 100%;
+        padding-left: 30px;
+    }
+
+    #section-creerVosFormations{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        padding: 100px 10px;
+    }
+
+    
+
+    #section-creerVosFormationsBlocOne {
+        display: contents;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #section-creerVosFormationsBlocOne h2  { 
+        order: 1; 
+        text-align: center;
+    }
+    #section-creerVosFormationsBlocImg     {
+         order: 2; 
+    }
+    #section-creerVosFormationsBlocOne div {
+         order: 3; 
+    }
+
+    #section-creerVosFormationsBlocImg img{
+        padding-right: 0;
+    }
+
+    #section-aPropos{
+        flex-direction: column;
+    }
+
+    #section-aProposImg img{
+        padding: 80px;
+    }
+
+    #section-contact{
+        padding: 20px;
+    }
+
+    #section-contactInputs{
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    #section-contactInputs input{
+        width: 100%;
+    }
+
+    #containerFooter{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    #containerFooterMentionCoords{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #footerButtons{
+        display: none;
+    }
+
+    #section-contact h2{
+        text-align: center;
+    }
+
+    #section-contactLine{
+        display: none;
+    }
+
+    #footerLine{
+        display: none;
+    }
+
+    #footerMedias{
+        display: none;
+    }
+
+    #section-contact button {
+        width: 100%;
+    }
+
+    #footer{
+        padding: 30px;
+    }
+}
